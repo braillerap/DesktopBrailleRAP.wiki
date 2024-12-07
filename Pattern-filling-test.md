@@ -10,7 +10,7 @@ We choose two different test. The first test intend to select best tangible dots
 
 We choose to give each tenant 2 A3 paper sheet embossed with a grid of 4 x 4 square filled with different dots patterns. Each line of the grid use the same geometrical pattern, but pattern spacing is changed along columns, from wider spacing on the left to thicker spacing on the right. We use a BrailleRAP XL and A3 sheet, just because A3 allow bigger square to avoid disturbance between filling pattern and the edge of the square. Based on each individual result, we sum all results and select the 8 most selected patterns in the grid.
 
-
+![Pattern line example](https://github.com/braillerap/DesktopBrailleRAP/wiki/img/pattern_tuto.png)
 
 ### Pattern discrimination
 Based on selected pattern from the first step, we building something like a dominos game with 11 cards. Each selected pattern are embossed on 2 cards, each dominos is made of 2 cards with different patterns. The domino of the left as only one card pattern on is right. The domino on the right as only one card pattern on is left.
