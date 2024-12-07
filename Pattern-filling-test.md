@@ -13,7 +13,8 @@ We choose to give each tenant 2 A3 paper sheet embossed with a grid of 4 x 4 squ
 ![Pattern line example](https://github.com/braillerap/DesktopBrailleRAP/wiki/img/pattern_tuto.png)
 
 for patterns evaluation purpose we design an evaluation board where we can take notice of the attendant decision about pattern.
- 
+
+![Pattern evaluation board](https://github.com/braillerap/DesktopBrailleRAP/wiki/img/pattern_notation_board.png)
 
 ### Pattern discrimination
 Based on selected pattern from the first step, we building something like a dominos game with 11 cards. Each selected pattern are embossed on 2 cards, each dominos is made of 2 cards with different patterns. The domino of the left as only one card pattern on is right. The domino on the right as only one card pattern on is left.
