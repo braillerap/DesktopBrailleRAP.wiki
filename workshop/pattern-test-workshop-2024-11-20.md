@@ -99,7 +99,7 @@ Pattern evaluation global dashboard
 
 ![Pattern evaluation global dashboard](https://github.com/braillerap/DesktopBrailleRAP/wiki/workshop/img/pattern_result.png)
 
-|
+
 
 Domino evaluation global dashboard
 
