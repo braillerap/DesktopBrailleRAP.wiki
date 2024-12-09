@@ -111,5 +111,6 @@ Domino evaluation global dashboard
 When we started to think about this workshop and experiment, i expected to clearly eliminate some patterns, keeping just a few of them. And in than manner it is a fail. As writing DesktopBrailleRAP software, i just try to make a wide patterns chart (as in color chart), expecting just to retain a few usefull ones. What we have learn is that pattern usage clearly depends on the use case. If you just want to "draw" a simple shape on tangible document, you can use a simple pattern with dense dots concentration. But if you want to draw a map, and distingish more than 1 area, you need more complex pattern with the filling of a shape into it. The next step in DesktopBrailleRAP would be to delete most of the dense pattern and keep just one, and maybe delete the "dot" pattern as the result show that it is never well differentiated from the other patterns.
 
 ## Annexes
-Brut individual results [](https://github.com/braillerap/DesktopBrailleRAP/wiki/workshop/img/Annexes_motifs_atelier_AVH.pdf)
-All the svg used in workshop [](https://github.com/braillerap/DesktopBrailleRAP/wiki/workshop/img/svg.zip)
+Brut individual results [Annexes_motifs_atelier_AVH.pdf](https://github.com/braillerap/DesktopBrailleRAP/wiki/workshop/img/Annexes_motifs_atelier_AVH.pdf)
+
+All the svg used in workshop [svg.zip](https://github.com/braillerap/DesktopBrailleRAP/wiki/workshop/img/svg.zip)
