@@ -12,7 +12,7 @@ We choose to give each attendee 2 A3 paper sheet embossed with a grid of 4 x 4 s
 
 ![Pattern line example](https://github.com/braillerap/DesktopBrailleRAP/wiki/img/pattern_tuto.png)
 
-for patterns evaluation purpose we design an evaluation board where we can take notice of the attendant decision about pattern.
+for patterns evaluation purpose we design an evaluation board where we can take notice of the attendee decision about pattern.
 
 ![Pattern evaluation board](https://github.com/braillerap/DesktopBrailleRAP/wiki/img/pattern_notation_board.png)
 
