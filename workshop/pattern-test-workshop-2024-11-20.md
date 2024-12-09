@@ -96,9 +96,13 @@ THANKS ! This is great! Dream of retouching a map because you quickly become loc
 
 ## Global workshop result
 Pattern evaluation global dashboard
+
 ![Pattern evaluation global dashboard](https://github.com/braillerap/DesktopBrailleRAP/wiki/workshop/img/pattern_result.png)
 
+|
+
 Domino evaluation global dashboard
+
 ![Domino evaluation global dashboard](https://github.com/braillerap/DesktopBrailleRAP/wiki/workshop/img/domino_result.png)
 
 
