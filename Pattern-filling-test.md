@@ -56,18 +56,18 @@ A group a 4 to 6 unsighted attendee.
 - Introduce the BrailleRAP project and dot patterns interest.
 - Introduce the workshop purpose and the evaluation method in 3 steps.
 
-        step 1
-        - Pattern selection test. Each attendee will receive 2 sheet of paper with 4 x 4 grid of 4 different patterns with differents spacing
-        - Each attendee will individually have to select the 8 most valuable pattern in the grid. They select a pattern by putting a mark on the selected pattern with a pencil.
-        - A global selection of 8 patterns will be made based on each individual result.
-        
+    step 1
+    - Pattern selection test. Each attendee will receive 2 sheet of paper with 4 x 4 grid of 4 different patterns with differents spacing
+    - Each attendee will individually have to select the 8 most valuable pattern in the grid. They select a pattern by putting a mark on the selected pattern with a pencil.
+    - A global selection of 8 patterns will be made based on each individual result.
+    
 
-        step 2
-        - Dominos game. Each attendee will have to build a line of 11 dominos with correct patterns association.
-        
+    step 2
+    - Dominos game. Each attendee will have to build a line of 11 dominos with correct patterns association.
+    
 
-        step 3
-        - Real life example. while attendee wait for the domino game, one assistant will show some real life example of pattern filling. This is the "cool" part of the workshop, prepare on a BrailleRAP some cool stuff using patterns filling, with different context, geography, monuments, biology...
+    step 3
+    - Real life example. while attendee wait for the domino game, one assistant will show some real life example of pattern filling. This is the "cool" part of the workshop, prepare on a BrailleRAP some cool stuff using patterns filling, with different context, geography, monuments, biology...
 
 #### Step 1
 
