@@ -87,7 +87,7 @@ The finger pixel is the pad of the finger. Having nomenclatures to define textur
 ### Sébastien 
 THANKS ! This is great! Dream of retouching a map because you quickly become locked in a bubble. With the tight stitches I find my puzzle. With the dominoes I was sure of myself, it made my work easier. On the fetus it was great, we need to work on that and adding color would be even better! The ideal is to mix patterns and make different versions. For example, it would be good to dissociate filling the drawing of the elephant with one pattern and the mouse with another. I was able to easily recognize Brittany thanks to the outline and I was able to visualize it.
 
-### Some remark about the workshop
+## Remarks about the workshop
 - Emphasize during the chart testing phase that the objective is not to guess a shape, that they are all squares.
 - Remove the line which serves as a marker at the entry of each line or separate it from the first square because it gives the impression that it extends into the line of the square and this is confusing
 - Ask people born blind because they will probably have another perception and other interesting comments.
