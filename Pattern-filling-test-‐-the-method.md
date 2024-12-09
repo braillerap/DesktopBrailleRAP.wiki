@@ -30,12 +30,14 @@ Again, we design a board to report pattern association success and error. Each c
 ## Workshop Process
 
 ### Needed tools
-- camera
-- audio recording tool (smartphone)
+- Camera
+- Audio recording tool (smartphone)
 - 1 pencil for each attendee.
 - 1 pattern evaluation board for each attendee.
 - 1 dominos evaluation board for each attendee.
 - White board / postits / markers
+- 1 Embossed pattern grids for pattern evaluation for each attendee - Use a BrailleRAP
+- 4 embossed cards of each evaluated pattern to be ready to build 2 domino game. Use a BrailleRAP
 
 ### Assistant
 - 2 assistants to help attendee in the evaluation process and record results.
