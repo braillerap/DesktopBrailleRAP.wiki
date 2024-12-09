@@ -67,7 +67,7 @@ A group a 4 to 6 unsighted attendee.
         
 
         step 3
-        - Real life example. while attendee wait for the domino game, one assistant will show some real life example of pattern filling.
+        - Real life example. while attendee wait for the domino game, one assistant will show some real life example of pattern filling. This is the "cool" part of the workshop, prepare on a BrailleRAP some cool stuff using patterns filling, with different context, geography, monuments, biology...
 
 #### Step 1
 
@@ -91,3 +91,7 @@ Each attendee will have an assistant to help. Once the attendee finish the domin
 
 
 #### Step 3
+Taking Place
+One assistant will show the real life example of pattern filling. A good idea is to introduce the subject and as attendee discover each part of the document with is fingers, explain the subject.
+
+
