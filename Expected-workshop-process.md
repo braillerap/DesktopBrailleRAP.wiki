@@ -1,1 +1,0 @@
-Given the evaluation method for tangible pattern, we design a workshop 
