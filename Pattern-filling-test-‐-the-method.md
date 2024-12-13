@@ -1,4 +1,4 @@
-Since BrailleRAP use a 3d printer controller, we use vector graphics for years to test the opportunity of "printing" something else than Braille. So we try streets and building plan, geographic map and so on. This basic tests was the basis of DesktopBrailleRAP. DesktopBrailleRAP allow you to mix Braille annotation with embossed vector graphics. 
+Since BrailleRAP use a 3d printer controller, we use vector graphics for years to test the opportunity of "printing" something else than Braille. So we try streets and building plan, geographic map and so on. This basic tests was the basis of DesktopBrailleRAP. DesktopBrailleRAP allow you to mix Braille annotation with embossed vector graphics. When we added the pattern feature in DeskopBrailleRAP, we had good feedback from the community. But we had no way to evaluate the quality of the pattern, so we decide to make a test to evaluate patterns in DesktopBrailleRAP.
 
 
 ## Evaluation method
