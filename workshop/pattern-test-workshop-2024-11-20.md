@@ -18,7 +18,7 @@ on 20/11/204 we made a pattern test workshop in the Humanlab, the [My Human Kit]
 
 ![Workshop global view](https://github.com/braillerap/DesktopBrailleRAP/wiki/workshop/img/20241120_145912.jpg)
 
-After some presentation of each association and the purpose of the workshop, we started with the first test.
+After some presentation of each organization and the purpose of the workshop, we started with the first test.
 
 ![Jean-Luc evaluating some patterns in grids](https://github.com/braillerap/DesktopBrailleRAP/wiki/workshop/img/20241120_150511.jpg)
 ![Sebastien evaluating some patterns in grids](https://github.com/braillerap/DesktopBrailleRAP/wiki/workshop/img/20241120_150506.jpg)
