@@ -97,6 +97,12 @@ Taking Place
 One assistant will show the real life example of pattern filling. A good idea is to introduce the subject and as attendee discover each part of the document with is fingers, explain the subject.
 
 
-# The workshop
+## The workshop
 Base on the plan before, we made a workshop at MyHumanKit place on 20/11/2024. The results are available here:https://github.com/braillerap/DesktopBrailleRAP/wiki/pattern-test-workshop-2024-11-20
 
+## About the authors
+This workshop process his a collaborative work of
+- Charlie (MyHumanKit)
+- Delphine (MyHumanKit)
+- Lucie (MyHumanKit)
+- Stéphane (BrailleRAP)
