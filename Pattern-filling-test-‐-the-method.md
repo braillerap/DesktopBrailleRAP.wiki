@@ -101,7 +101,7 @@ One assistant will show the real life example of pattern filling. A good idea is
 Base on the plan before, we made a workshop at MyHumanKit place on 20/11/2024. The results are available here:https://github.com/braillerap/DesktopBrailleRAP/wiki/pattern-test-workshop-2024-11-20
 
 ## About the authors
-This workshop process his a collaborative work of
+This workshop process is a collaborative work by
 - Charlie (MyHumanKit)
 - Delphine (MyHumanKit)
 - Lucie (MyHumanKit)
