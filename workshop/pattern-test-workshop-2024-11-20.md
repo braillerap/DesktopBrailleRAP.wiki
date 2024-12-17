@@ -38,7 +38,7 @@ this step require a lot of concentration
 
 ![Sebastien concentrate on filling the patterns](https://github.com/braillerap/DesktopBrailleRAP/wiki/workshop/img/IMG20241120162403_dominos_sebastien.jpg)
 
-While 2 attendees where solving the pattern domino, Stephane where showcasing some patterns usage on tangible documents : A map of Africa, a representatio of the Eiffel tower, a map of France with a particular region filled with patterns, and a representation of a fetal ultrasound (courtesy of C Avezedo from [Humanlab Inria](https://project.inria.fr/handitechlabinria/fr/) )
+While 2 attendees where solving the pattern domino, Stephane where showcasing some patterns usage on tangible documents : A map of Africa, a drawing of the Eiffel tower, a map of France with a particular region filled with patterns, and a representation of a fetal ultrasound (courtesy of C Avezedo from [Humanlab Inria](https://project.inria.fr/handitechlabinria/fr/) )
 
 ![Jean-Marc evaluating a map of France on A3 sheet](https://github.com/braillerap/DesktopBrailleRAP/wiki/workshop/img/IMG20241120161016_ok_JM_carte_afrique.jpg)
 
