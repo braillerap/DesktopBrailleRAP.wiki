@@ -24,7 +24,7 @@ Based on selected pattern from the first step, we building something like a domi
 The domino on the left as only one card pattern on is right. The domino on the right as only one card pattern on is left. Each attendee should successfully associate dominos with same pattern.
 Again, we design a board to report pattern association success and error. Each correct association count for 2 (2 cards successfully associated with the same pattern). Each error count for 1 error on each pattern involve.
 
-![Domino example](https://github.com/braillerap/DesktopBrailleRAP/wiki/img/pattern_notation_board.png)
+![Domino example](https://github.com/braillerap/DesktopBrailleRAP/wiki/img/domino_notation_board.png)
 
 
 ## Workshop Process
