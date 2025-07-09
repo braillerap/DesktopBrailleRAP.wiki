@@ -42,7 +42,7 @@ the second one is only three line of text, but with a custom spacing between eac
 with each of the test file i test embossing different speed / acceleration / algo to check the embossing quality (dots alignments) and the effect on speed.
 
 the result are as follow, the new optimization is called **strong
-optimization** in DesktopBrailleRAP. The tests were mades on quality paper that stick on paper roll.
+optimization** in DesktopBrailleRAP. The tests were mades on quality paper that stick on paper roll. 8000 mm/mn is the fastest speed achievable with a well build BrailleRAP and a 8 bits MKS board. 
 
 
 ## Test1
@@ -54,3 +54,15 @@ optimization** in DesktopBrailleRAP. The tests were mades on quality paper that 
 |4000|6000|00:08:11|00:03:56|00:02:15|good|
 |8000|8000|00:04:46|00:02:40|00:01:52|good|
 
+
+## Test2
+
+| Speed (mm/m) | Accel (mm/s-2) | **forward only** | **easy** | **strong**| Quality |
+|--------------|----------------|------------------|----------|----------|---------|
+|4000|1500|00:01:56|00:01:27|00:01:18|good|
+|4000|6000|00:01:44|00:01:21|00:01:14|good|
+
+## Conclusion
+
+
+As we can see in result increasing the speed and acceleration as some succes, but the new **strong optimization** do better at the lowest speed which decrease the risk of slip between the paper roll and the material sheet. As this option is not a good option for metal sheets, it can be used on paper for every day use and nearly double the speed of embossing a page.
