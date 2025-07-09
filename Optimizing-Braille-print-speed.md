@@ -66,3 +66,5 @@ optimization** in DesktopBrailleRAP. The tests were mades on quality paper that 
 
 
 As we can see in result increasing the speed and acceleration as some succes, but the new **strong optimization** do better at the lowest speed which decrease the risk of slip between the paper roll and the material sheet. As this option is not a good option for metal sheets, it can be used on paper for every day use and nearly double the speed of embossing a page.
+
+We can also see that the new optimization is efficient when graphics and Braille are mixed, with Braille only the small gain is not worth taking the risk of misalignment.
