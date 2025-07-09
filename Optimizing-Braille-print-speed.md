@@ -48,6 +48,7 @@ optimization** in DesktopBrailleRAP. The tests were mades on quality paper that 
 ## Test1
 
 | Speed (mm/m) | Accel (mm/s-2) | **forward only** | **easy** | **strong**| Quality |
+|--------------|----------------|------------------|----------|----------|---------|
 |4000|1500|00:08:20|00:04:09|00:02:26|good|
 |4000|3000|00:08:14|00:04:00|00:02:18|good|
 |4000|6000|00:08:11|00:03:56|00:02:15|good|
