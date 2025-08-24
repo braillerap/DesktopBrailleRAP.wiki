@@ -23,7 +23,7 @@ Once you get rid of top and bottom parts of the can, open the resulting cylinder
 
 # Preparing aluminum foils for embossing
 
-You can use aluminum foils straight away in the BrailleRAP, taping the foil on a 160g paper sheet will give you better results, and you don't need to adjust speed and acceleration. Once taped on paper you can use the aluminum foil as you would use standard paper. Don't worry of the tape position on the foil, you can emboss the aluminum foil thru the tape without quality drop. Remind to tape the aluminum foil on the suitable position corelated with your DesktopBrailleRAP document if you want to emboss the foil.
+You can use aluminum foils straight away in the BrailleRAP, taping the foil on a 160g paper sheet will give you better results, and you don't need to adjust speed and acceleration. Once taped on paper you can use the aluminum foil as you would use standard paper. Don't worry of the tape position on the foil, you can emboss the aluminum foil thru the tape without quality drop. Remind to tape the aluminum foil on the suitable position correlated with your DesktopBrailleRAP document if you want to emboss the foil.
 
 ![taped aluminum foil on 160g paper sheet](./coraltags/img/taped_foil.jpg "taped aluminum foil on 160g paper sheet")
 
