@@ -56,9 +56,34 @@ Save your tag in a **SVG** document. You are now ready to use the SVG document w
 
 ## The best way
 
-Many softwares allowes you to build some vector graphics (word, openoffice ...). In fact they often use hidden geometries that will be reported on the tags, and it can result in les beautiful tags. The main issue you will also faced is that when you translate a standard character in vector graphic, standard process translate the stroke of the character in path, and the result is a character that as 2 path and it will look like "doubled" once embossed. This is a standard issue in digital fabrication, you face the same issue in laser cutting or cnc.
+Many softwares allowes you to build some vector graphics (word, openoffice ...). In fact they often use hidden geometries that will be reported on the tags, and it can result in les beautiful tags. The main issue you will also faced is that when you translate a standard character in vector graphic, standard process translate the stroke of the character in path, and the result is a character with 2 path and it will look like "doubled" once embossed. This is a standard issue in digital fabrication, you face the same issue in laser cutting or cnc.
 
 ![Tags creation method compared](./coraltags/img/coral_tags_process_comp.jpg "The two methods compared")
+
+Instead of using a complex series of softwares, we will simply use **Inkscape** as it it is a native vector graphics creation tool.
+
+### Creating the document
+
+Create a new document in **Inkscape**, use the document properties to be sure to use **mm** units, suppress the document border and set the scale to 1.0.
+
+![document properties to set at start in Inkscape](./coraltags/img/coral_tags_docproperties.png)
+
+You can draw the tag border with **Inkscape** tool, you may find useful to open this templates. Open the template file with inkscape, copy the label you love, and paste it in your document.
+The tag templates file is available [here](./coraltags/tags_template.svg), simply use the "save link as" feature of your browser.
+
+### Create a text suitable for embossing
+
+With the **Inkscape** text tool, create your tag label with a standard font like "Arial" or "Sans-Serif", select a font size and apply the text properties.
+
+![Inkscape text properties](./coraltags/img/coral_tags_vector_test.png)
+
+we will now translate the text in single beautiful vectors path using the **hershey** extension. Select the text with the mouse selection, use the option "Extensions/text/Hershey text" in the main menu.
+
+![Hershey extension menu](./coraltags/img/coral_tags_hershey_ext.png)
+
+In the Hershey option, select the **hershey-sans-stroke** font and activate the option **preserve original text**.
+![Hershey extension options](./coraltags/img/coral_tags_hershey_option.png)
+
 
 
 
