@@ -123,8 +123,8 @@ The last step is to set good option for aluminum embossing. Display the applicat
 
 Your are now ready to go to the **Print** page and use the **Print** button to emboss your tag on the aluminum foil.
 
-![Two tags embossed on aluminum foil from recycled can](./coraltags/img/coral_tags_justembossed.jpg).
+![Two tags embossed on aluminum foil from a recycled can](./coraltags/img/coral_tags_justembossed.jpg "Two tags embossed on aluminum foil from a recycled can").
 
 Once BrailleRAP end the embossing process, use some scissors to get you tags and enjoy.
 
-![Exemple of tags used on coral reef](./coraltags/img/coral_tags.jpg)
+![Example of tags used on coral reef](./coraltags/img/coral_tags.jpg "Example of tags used on coral reef")
