@@ -1,6 +1,6 @@
 # Making aluminium tags
 
-In summer 2025 i came in Bali for the Dinacon event at Sea Community. During the summer we experimented and make some tags from recycled aluminium can. The main idea was making some tags that last long in sea water on coral restoration table.
+In summer 2025 i came in Bali for the [Dinacon](https://2025.dinacon.org) event at [Sea Community](https://www.seacommunities.com/). During the summer we experimented and make some tags from recycled aluminium can. The main idea was making some tags that last long in sea water on coral restoration table.
 
 ![A tag exemple during our stay in Bali](./coraltags/img/tags_example1.jpg)
 
@@ -9,14 +9,14 @@ In summer 2025 i came in Bali for the Dinacon event at Sea Community. During the
 
 - A bunch of empty soda cans.
 - A soda can slicer.
-- A BrailleRAP..
+- A [BrailleRAP](https://www.braillerap.org/en)..
 - A bunch of paper shets.
 - Tape, painter blue tape work fine.
-- **DesktopBrailleRAP** and **Inkscape** software.
+- [**DesktopBrailleRAP**](https://github.com/braillerap/DesktopBrailleRAP/releases) and **Inkscape** software.
 
 # Slicing soda cans
 
-During Dinacon, we experimented some can slicers. [This one is 3d printable and work fine] (https://www.printables.com/model/1167253-soda-can-slicer). Of course you can open can with knifes or scissors but you will have far better results with a can slicer. Remind that aluminium foil cut from soda cannister, can be very sharp ! beware of your fingers !
+During [Dinacon](https:/2025.dinacon.org), we experimented some can slicers. [This one is 3d printable and work fine](https://www.printables.com/model/1167253-soda-can-slicer). Of course you can open can with knifes or scissors but you will have far better results with a can slicer. Remind that aluminium foil cut from soda cannister, can be very sharp ! beware of your fingers !
 
 ![Saad slicing some soda cans during Dinacon](./coraltags/img/slicing_can.jpg "Saad slicing some soda cans during Dinacon").
 ![Sliced cans, notice the clean edge](./coraltags/img/sliced_can.jpg "Sliced cans, notice the clean edge")
@@ -127,4 +127,6 @@ Your are now ready to go to the **Print** page and use the **Print** button to e
 
 ![Two tags embossed on aluminum foil from recycled can](./coraltags/img/coral_tags_justembossed.jpg).
 
+Once BrailleRAP end the embossing process, use some scissors to get you tags and enjoy.
 
+![Exemple of tags used on coral reef](./coraltags/img/coral_tags.jpg)
