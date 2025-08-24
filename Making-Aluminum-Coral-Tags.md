@@ -1,8 +1,6 @@
-# Making aluminium tags
+In summer 2025 i came in Bali for the [Dinacon](https://2025.dinacon.org) event at [Sea Community](https://www.seacommunities.com/). During the summer we experimented and make some tags from recycled aluminum can. The main idea was making some tags that last long in sea water on coral restoration table.
 
-In summer 2025 i came in Bali for the [Dinacon](https://2025.dinacon.org) event at [Sea Community](https://www.seacommunities.com/). During the summer we experimented and make some tags from recycled aluminium can. The main idea was making some tags that last long in sea water on coral restoration table.
-
-![A tag exemple during our stay in Bali](./coraltags/img/tags_example1.jpg)
+![A tag example during our stay in Bali](./coraltags/img/tags_example1.jpg)
 
 
 # What you need
@@ -10,30 +8,30 @@ In summer 2025 i came in Bali for the [Dinacon](https://2025.dinacon.org) event 
 - A bunch of empty soda cans.
 - A soda can slicer.
 - A [BrailleRAP](https://www.braillerap.org/en)..
-- A bunch of paper shets.
+- A bunch of paper sheets.
 - Tape, painter blue tape work fine.
-- [**DesktopBrailleRAP**](https://github.com/braillerap/DesktopBrailleRAP/releases) and **Inkscape** software.
+- [**DesktopBrailleRAP**](https://github.com/braillerap/DesktopBrailleRAP/releases) and [**Inkscape**](https://inkscape.org/) software.
 
 # Slicing soda cans
 
-During [Dinacon](https:/2025.dinacon.org), we experimented some can slicers. [This one is 3d printable and work fine](https://www.printables.com/model/1167253-soda-can-slicer). Of course you can open can with knifes or scissors but you will have far better results with a can slicer. Remind that aluminium foil cut from soda cannister, can be very sharp ! beware of your fingers !
+During [Dinacon](https:/2025.dinacon.org), we experimented some can slicers. [This one is 3d printable and work fine](https://www.printables.com/model/1167253-soda-can-slicer). Of course you can open cans with a knife or scissors, but you will have far better results and clean edges with a can slicer. Remind that aluminum foil cut from soda cannister, can be very sharp ! beware of your fingers !
 
 ![Saad slicing some soda cans during Dinacon](./coraltags/img/slicing_can.jpg "Saad slicing some soda cans during Dinacon").
 ![Sliced cans, notice the clean edge](./coraltags/img/sliced_can.jpg "Sliced cans, notice the clean edge")
 
 Once you get rid of top and bottom parts of the can, open the resulting cylinder with metal scissors and flatten the aluminum foil by sliding it along the edge of a table.
 
-# Preparing aluminium foils for embossing
+# Preparing aluminum foils for embossing
 
-You can use aluminium foils straight away in the BrailleRAP, taping the foil on a 160g paper sheet will gitve you better results, and you don't need to adjust speed and acceleration. Once taped on paper you can use the aluminium foil as you would use standard paper. Don't worry of the tape position on the foil, you can emboss the aluminium foil thru the tape without quality drop. Remind to tape the aluminium foil on the suitable position corelated with your DesktopBrailleRAP document if you want to emboss the foil.
+You can use aluminum foils straight away in the BrailleRAP, taping the foil on a 160g paper sheet will give you better results, and you don't need to adjust speed and acceleration. Once taped on paper you can use the aluminum foil as you would use standard paper. Don't worry of the tape position on the foil, you can emboss the aluminum foil thru the tape without quality drop. Remind to tape the aluminum foil on the suitable position corelated with your DesktopBrailleRAP document if you want to emboss the foil.
 
-![taped aluminium foil on 160g paper sheet](./coraltags/img/taped_foil.jpg "taped aluminium foil on 160g paper sheet")
+![taped aluminum foil on 160g paper sheet](./coraltags/img/taped_foil.jpg "taped aluminum foil on 160g paper sheet")
 
 # Preparing DesktopBrailleRAP ready SVG file
 
 ## The fast easy way
 
-Use any wysiwig software you love to make your tags schematics. Remember that DesktopBrailleRAP use edges as vectors and fill these vectors with embossed dots. Take account of the foil dimension for your tag creation, you don't want a tag half embossed on aluminium, and half on paper.
+Use any wysiwyg editor you love to make your tags schematics. Remember that DesktopBrailleRAP use edges as vectors and "fill" these vectors with embossed dots. Take account of the foil dimension for your tag creation, you don't want a tag half embossed on aluminum, and half on paper.
 
 With your beloved software, print your document in **pdf** format.
 
@@ -104,14 +102,14 @@ You can now save your tag as SVG file, and use it with **DesktopBrailleRAP**.
 
 # Use **DesktopBrailleRAP** to emboss the tag
 
-Insert the aluminium foil taped on a piece of paper in  the BrailleRAP and start **DesktopBrailleRAP** software.
+Insert the aluminum foil taped on a piece of paper in  the BrailleRAP and start **DesktopBrailleRAP** software.
 
 Open **DesktopBrailleRAP** software and use the **SVG import** feature. Use the **Import** button to select your tag SVG file.
 
 ![DesktopBrailleRAP import SVG feature](./coraltags/img/coral_tags_desktopbrap_importsvg.png)
 
 
-Once the tag imported in DesktopBrailleRAP, you need the set the position of your tag according to the position of the aluminium foil on the paper sheet. Use the **position** feature to set the position of your tag.
+Once the tag imported in DesktopBrailleRAP, you need the set the position of your tag according to the position of the aluminum foil on the paper sheet. Use the **position** feature to set the position of your tag.
 
 ![DesktopBrailleRAP position feature](./coraltags/img/coral_tags_desktopbrap_position.png)
 
@@ -119,11 +117,11 @@ Select the tag with the mouse, and enter the tag desired X,Y position in the pos
 
 ![DesktopBrailleRAP screenshot with tag on the top left](./coraltags/img/coral_tags_desktopbrap_positionok.png)
 
-The last step is to set good option for aluminium embossing. Display the application options with the menu "Options". In option you should select **Forward Only** as path optimization and **step delta along path** to 1.8 (or select the aluminium preset depending on your version).
+The last step is to set good option for aluminum embossing. Display the application options with the menu "Options". In option you should select **Forward Only** as path optimization and **step delta along path** to 1.8 (or select the aluminum preset depending on your version).
 
 ![DesktopBrailleRAP options](./coraltags/img/coral_tags_desktopbrap_option_step.png)
 
-Your are now ready to go to the **Print** page and use the **Print** button to emboss your tag on the aluminium foil.
+Your are now ready to go to the **Print** page and use the **Print** button to emboss your tag on the aluminum foil.
 
 ![Two tags embossed on aluminum foil from recycled can](./coraltags/img/coral_tags_justembossed.jpg).
 
