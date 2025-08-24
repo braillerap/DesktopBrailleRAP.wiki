@@ -21,7 +21,7 @@ This algorithm function well as all lines of dots in Braille characteres are ali
 
 As soon as you insert some vector graphics on the page, you break the rule of having all dots well aligned in line. As the algorithm try to move the material with forward only rules, the BrailleRAP spend is time moving from the right to the  and back, just because some dots are spaced by a few tenth of millimeters.
 
-For the first release of DesktopBrailleRAP we implement a new version of the forward only algorithm. Instead of strictly sort the dots on Y ascending order, the algoithm allow some tolerance on the Y position, considering that a dot at 10,5 is on the same line as 10,6. Giving a tolerance of a few millimeters we achieved a fastest embossing speed that work well on paper and some material, just because backward movement are limited to a few millimeters. But on recycled can aluminium its enough to have some misaligned point in Braille, which make the document useless for Braille Reader. 
+For the first release of DesktopBrailleRAP we implement a new version of the forward only algorithm. Instead of strictly sort the dots on Y ascending order, the algorithm allow some tolerance on the Y position, considering for example that a dot at Y=10,5 is on the same line as Y=10,6. Giving a tolerance of a few tenth of millimeters, we achieved a fastest embossing speed that work well on paper and some material, just because backward movement are limited to a few millimeters. But on recycled can aluminium its enough to have some misaligned point in Braille, which make the document useless for Braille Reader. 
 
 This version of the algorithm is available in DesktopBrailleRAP option under the name **Easy Optimization**.
 

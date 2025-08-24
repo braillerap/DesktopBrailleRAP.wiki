@@ -29,7 +29,7 @@ You can use aluminium foils straight away in the BrailleRAP, taping the foil on 
 
 ![taped aluminium foil on 160g paper sheet](./coraltags/img/taped_foil.jpg "taped aluminium foil on 160g paper sheet")
 
-# Preparing DesktopBrailleRAP document
+# Preparing DesktopBrailleRAP ready SVG file
 
 ## The fast easy way
 
@@ -84,6 +84,47 @@ we will now translate the text in single beautiful vectors path using the **hers
 In the Hershey option, select the **hershey-sans-stroke** font and activate the option **preserve original text**.
 ![Hershey extension options](./coraltags/img/coral_tags_hershey_option.png)
 
+At then of the hershey process, you get another object with your text represented as a single beautiful path. If everything is ok, you can delete the original text object.
 
+![Hershey process result](./coraltags/img/coral_tags_after_hershey.png)
+
+Now you need to center the vectorized text on your tag. Select the text with the mouse, and select the tag with the mouse while pressing the `CTRL` key. Once you have the 2 elements selected (the tag stroke and the text), you can use the horizontal center and verticla center feature to center the text on the tag stroke.
+
+![Center text on tag](./coraltags/img/coral_tags_center_vector.png)
+
+When your tag is ready, you need to reduce the document size, just to have the SVG file using only needed size to display the tag. We will use the **document properties** on menu file/document properties to do that.
+
+![The document properties menu](./coraltags/img/coral_tags_docproperties.png)
+
+Once the Document properties are displayed, use the **resize to content** button.
+
+![Document properties dialog box](./coraltags/img/coral_tags_docproperties_final.png) 
+
+You can now save your tag as SVG file, and use it with **DesktopBrailleRAP**.
+
+# Use **DesktopBrailleRAP** to emboss the tag
+
+Insert the aluminium foil taped on a piece of paper in  the BrailleRAP and start **DesktopBrailleRAP** software.
+
+Open **DesktopBrailleRAP** software and use the **SVG import** feature. Use the **Import** button to select your tag SVG file.
+
+![DesktopBrailleRAP import SVG feature](./coraltags/img/coral_tags_desktopbrap_importsvg.png)
+
+
+Once the tag imported in DesktopBrailleRAP, you need the set the position of your tag according to the position of the aluminium foil on the paper sheet. Use the **position** feature to set the position of your tag.
+
+![DesktopBrailleRAP position feature](./coraltags/img/coral_tags_desktopbrap_position.png)
+
+Select the tag with the mouse, and enter the tag desired X,Y position in the position section. Then use the **set position** button.
+
+![DesktopBrailleRAP screenshot with tag on the top left](./coraltags/img/coral_tags_desktopbrap_positionok.png)
+
+The last step is to set good option for aluminium embossing. Display the application options with the menu "Options". In option you should select **Forward Only** as path optimization and **step delta along path** to 1.8 (or select the aluminium preset depending on your version).
+
+![DesktopBrailleRAP options](./coraltags/img/coral_tags_desktopbrap_option_step.png)
+
+Your are now ready to go to the **Print** page and use the **Print** button to emboss your tag on the aluminium foil.
+
+![Two tags embossed on aluminum foil from recycled can](./coraltags/img/coral_tags_justembossed.jpg).
 
 
