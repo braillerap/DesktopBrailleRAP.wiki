@@ -1,0 +1,64 @@
+# Making aluminium tags
+
+In summer 2025 i came in Bali for the Dinacon event at Sea Community. During the summer we experimented and make some tags from recycled aluminium can. The main idea was making some tags that last long in sea water on coral restoration table.
+
+![A tag exemple during our stay in Bali](./coraltags/img/tags_example1.jpg)
+
+
+# What you need
+
+- A bunch of empty soda cans.
+- A soda can slicer.
+- A BrailleRAP..
+- A bunch of paper shets.
+- Tape, painter blue tape work fine.
+- **DesktopBrailleRAP** and **Inkscape** software.
+
+# Slicing soda cans
+
+During Dinacon, we experimented some can slicers. [This one is 3d printable and work fine] (https://www.printables.com/model/1167253-soda-can-slicer). Of course you can open can with knifes or scissors but you will have far better results with a can slicer. Remind that aluminium foil cut from soda cannister, can be very sharp ! beware of your fingers !
+
+![Saad slicing some soda cans during Dinacon](./coraltags/img/slicing_can.jpg "Saad slicing some soda cans during Dinacon").
+![Sliced cans, notice the clean edge](./coraltags/img/sliced_can.jpg "Sliced cans, notice the clean edge")
+
+Once you get rid of top and bottom parts of the can, open the resulting cylinder with metal scissors and flatten the aluminum foil by sliding it along the edge of a table.
+
+# Preparing aluminium foils for embossing
+
+You can use aluminium foils straight away in the BrailleRAP, taping the foil on a 160g paper sheet will gitve you better results, and you don't need to adjust speed and acceleration. Once taped on paper you can use the aluminium foil as you would use standard paper. Don't worry of the tape position on the foil, you can emboss the aluminium foil thru the tape without quality drop. Remind to tape the aluminium foil on the suitable position corelated with your DesktopBrailleRAP document if you want to emboss the foil.
+
+![taped aluminium foil on 160g paper sheet](./coraltags/img/taped_foil.jpg "taped aluminium foil on 160g paper sheet")
+
+# Preparing DesktopBrailleRAP document
+
+## The fast easy way
+
+Use any wysiwig software you love to make your tags schematics. Remember that DesktopBrailleRAP use edges as vectors and fill these vectors with embossed dots. Take account of the foil dimension for your tag creation, you don't want a tag half embossed on aluminium, and half on paper.
+
+With your beloved software, print your document in **pdf** format.
+
+With **Inkscape** import the pdf document, with these importation options:
+
+![Inkscape import menu](./coraltags/img/coral_tags_inkscape_import.png)
+
+![Importation options](./coraltags/img/coral_tags_inkscpape_import_options.png)
+
+As DesktopBrailleRAP wil try to translate any text string in the final SVG document, you need to use the option **Draw all text**, this ensure that all characters in your document are translated in vector graphics.
+
+Once your pdf is in **Inkscape** you can edit it, before saving your document in SVG format check:
+- Your **Inkscape** document must be in **mm** units and in scale **1.0**.
+- Your **Inkscape** document must be resized to fit your graphics
+- Uncheck the **border** property to avoid unwanted rectangle around your graphic.
+
+![Document properties before saving the SVG file](./coraltags/img/coral_tags_docproperties_final.png)
+
+Save your tag in a **SVG** document. You are now ready to use the SVG document with **DesktopBrailleRAP**.
+
+## The best way
+
+Many softwares allowes you to build some vector graphics (word, openoffice ...). In fact they often use hidden geometries that will be reported on the tags, and it can result in les beautiful tags. The main issue you will also faced is that when you translate a standard character in vector graphic, standard process translate the stroke of the character in path, and the result is a character that as 2 path and it will look like "doubled" once embossed. This is a standard issue in digital fabrication, you face the same issue in laser cutting or cnc.
+
+![Tags creation method compared](./coraltags/img/coral_tags_process_comp.jpg "The two methods compared")
+
+
+
