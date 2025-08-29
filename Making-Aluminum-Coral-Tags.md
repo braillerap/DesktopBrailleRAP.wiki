@@ -14,7 +14,7 @@ In summer 2025 i came in Bali for the [Dinacon](https://2025.dinacon.org) event 
 
 # Slicing soda cans
 
-During [Dinacon](https:/2025.dinacon.org), we experimented some can slicers. [This one is 3d printable and work fine](https://www.printables.com/model/1167253-soda-can-slicer). Of course you can open cans with a knife or scissors, but you will have far better results and clean edges with a can slicer. Remind that aluminum foil cut from soda cannister, can be very sharp ! beware of your fingers !
+During [Dinacon](https:/2025.dinacon.org), we experimented some can slicers. [This one is 3d printable and work fine](https://www.printables.com/model/1167253-soda-can-slicer). Of course you can open cans with a knife or scissors, but you will have far better results and clean edges with a can slicer. Remind that aluminum foil cut from soda cannister, can be very sharp ! beware of your fingers ! You find this [ring](./coraltags/canring-canring2.stl) useful to hold the can when you have cut bottom or top.
 
 ![Saad slicing some soda cans during Dinacon](./coraltags/img/slicing_can.jpg "Saad slicing some soda cans during Dinacon").
 ![Sliced cans, notice the clean edge](./coraltags/img/sliced_can.jpg "Sliced cans, notice the clean edge")
@@ -128,3 +128,6 @@ Your are now ready to go to the **Print** page and use the **Print** button to e
 Once BrailleRAP end the embossing process, use some scissors to get you tags and enjoy.
 
 ![Example of tags used on coral reef](./coraltags/img/coral_tags.jpg "Example of tags used on coral reef")
+
+
+![a view of Sea Community sea shore](./coraltags/img/shore.jpg)
