@@ -1,4 +1,4 @@
-In summer 2025 i came in Bali for the [Dinacon](https://2025.dinacon.org) event at [Sea Community](https://www.seacommunities.com/). During the summer we experimented and make some tags from recycled aluminum can. The main idea was making some tags that last long in sea water on coral restoration table.
+In summer 2025 i came in Bali for the [Dinacon](https://2025.dinacon.org) event at [Sea Communities](https://www.seacommunities.com/). During the summer we experimented and make some tags from recycled aluminum can. The main idea was making some tags that last long in sea water on coral restoration table.
 
 ![A tag example during our stay in Bali](./coraltags/img/tags_example1.jpg)
 
