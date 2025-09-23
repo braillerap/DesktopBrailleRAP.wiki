@@ -1,4 +1,4 @@
-In summer 2025 i came in Bali for the [Dinacon](https://2025.dinacon.org) event at [Sea Communities](https://www.seacommunities.com/). During the summer we experimented and make some tags from recycled aluminum can. The main idea was making some tags that last long in sea water on coral restoration table.
+In summer 2025 i came in Bali for the [Dinacon](https://2025.dinacon.org) event at [Sea Communities](https://www.seacommunities.com/). During the summer we experimented and make some tags from recycled aluminum cans. The main idea was making some tags that last long in sea water on coral restoration tables.
 
 ![A tag example during our stay in Bali](./coraltags/img/tags_example1.jpg)
 
@@ -14,7 +14,7 @@ In summer 2025 i came in Bali for the [Dinacon](https://2025.dinacon.org) event 
 
 # Slicing soda cans
 
-During [Dinacon](https:/2025.dinacon.org), we experimented some can slicers. [This one is 3d printable and work fine](https://www.printables.com/model/1167253-soda-can-slicer). Of course you can open cans with a knife or scissors, but you will have far better results and clean edges with a can slicer. Remind that aluminum foil cut from soda cannister, can be very sharp ! beware of your fingers ! You find this [ring](./coraltags/canring-canring2.stl) useful to hold the can when you have cut bottom or top.
+During [Dinacon](https:/2025.dinacon.org), we experimented some can slicers. [This one is 3d printable and work fine](https://www.printables.com/model/1167253-soda-can-slicer). Of course you can open cans with a knife or scissors, but you will have far better results and clean edges with a can slicer. Remind that aluminum foil cut from soda cannister, can be very sharp ! beware of your fingers ! You'll find this [ring](./coraltags/canring-canring2.stl) useful to hold the can when you have cut bottom or top.
 
 ![Saad slicing some soda cans during Dinacon](./coraltags/img/slicing_can.jpg "Saad slicing some soda cans during Dinacon").
 ![Sliced cans, notice the clean edge](./coraltags/img/sliced_can.jpg "Sliced cans, notice the clean edge")
